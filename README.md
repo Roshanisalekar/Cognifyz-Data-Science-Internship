@@ -54,3 +54,8 @@ This repository contains my completed work for the Cognifyz Data Science Interns
 **Cognifyz Technologies – Data Science Internship**
 
 This project demonstrates practical application of data science concepts including data preprocessing, exploratory data analysis, feature engineering, machine learning, and visualization.
+
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/20b3cb6b-8212-4d94-91f8-3b8319e5b7ce" />
+<img width="1920" height="1080" alt="3" src="https://github.com/user-attachments/assets/322c8b2c-c1e0-40ab-abb1-e0afe9d9f774" />
+<img width="1920" height="1080" alt="2" src="https://github.com/user-attachments/assets/74c550fa-ca9f-44ef-8dac-b4edb60ef3bf" />
